@@ -1,0 +1,46 @@
+{
+  "slug": "actuel-2026-27-les-joueurs-les-plus-surcotes",
+  "title": "Top 10 actuel (2026-27) : les joueurs les plus surcotés !",
+  "subject": "joueurs les plus surcotés",
+  "format": 10,
+  "temporalType": "dated",
+  "season": "2026-27",
+  "version": 1,
+  "publishedAt": "2026-11-09",
+  "videoId": "EtpFFMplEnE",
+  "tags": ["surcotes", "saison"],
+  "rankings": [
+    {
+      "ranker": "Bastien",
+      "side": "left",
+      "entries": [
+        { "rank": 1, "name": "Jalen Green", "entities": [{ "entityId": "jalen-green", "entityType": "player", "nbaId": 1630224 }] },
+        { "rank": 2, "name": "Keldon Johnson", "entities": [{ "entityId": "keldon-johnson", "entityType": "player", "nbaId": 1629640 }] },
+        { "rank": 3, "name": "Jaren Jackson Jr.", "entities": [{ "entityId": "jaren-jackson-jr", "entityType": "player", "nbaId": 1628991 }] },
+        { "rank": 4, "name": "Darius Garland", "entities": [{ "entityId": "darius-garland", "entityType": "player", "nbaId": 1629636 }] },
+        { "rank": 5, "name": "Zach LaVine", "entities": [{ "entityId": "zach-lavine", "entityType": "player", "nbaId": 203897 }] },
+        { "rank": 6, "name": "Domantas Sabonis", "entities": [{ "entityId": "domantas-sabonis", "entityType": "player", "nbaId": 1627734 }] },
+        { "rank": 7, "name": "Naz Reid", "entities": [{ "entityId": "naz-reid", "entityType": "player", "nbaId": 1629675 }] },
+        { "rank": 8, "name": "Donovan Mitchell", "entities": [{ "entityId": "donovan-mitchell", "entityType": "player", "nbaId": 1628378 }] },
+        { "rank": 9, "name": "Luguentz Dort", "entities": [{ "entityId": "luguentz-dort", "entityType": "player", "nbaId": 1629652 }] },
+        { "rank": 10, "name": "Dennis Schröder", "entities": [{ "entityId": "dennis-schroder", "entityType": "player", "nbaId": 203471 }] }
+      ]
+    },
+    {
+      "ranker": "Alex",
+      "side": "right",
+      "entries": [
+        { "rank": 1, "name": "Donovan Mitchell", "entities": [{ "entityId": "donovan-mitchell", "entityType": "player", "nbaId": 1628378 }] },
+        { "rank": 2, "name": "Jalen Green", "entities": [{ "entityId": "jalen-green", "entityType": "player", "nbaId": 1630224 }] },
+        { "rank": 3, "name": "Franz Wagner", "entities": [{ "entityId": "franz-wagner", "entityType": "player", "nbaId": 1630532 }] },
+        { "rank": 4, "name": "Kawhi Leonard", "entities": [{ "entityId": "kawhi-leonard", "entityType": "player", "nbaId": 202695 }] },
+        { "rank": 5, "name": "Tyrese Haliburton", "entities": [{ "entityId": "tyrese-haliburton", "entityType": "player", "nbaId": 1630169 }] },
+        { "rank": 6, "name": "Bam Adebayo", "entities": [{ "entityId": "bam-adebayo", "entityType": "player", "nbaId": 1628389 }] },
+        { "rank": 7, "name": "Lauri Markkanen", "entities": [{ "entityId": "lauri-markkanen", "entityType": "player", "nbaId": 1628374 }] },
+        { "rank": 8, "name": "Trey Murphy III", "entities": [{ "entityId": "trey-murphy-iii", "entityType": "player", "nbaId": 1630530 }] },
+        { "rank": 9, "name": "Cameron Johnson", "entities": [{ "entityId": "cameron-johnson", "entityType": "player", "nbaId": 1629661 }] },
+        { "rank": 10, "name": "Josh Giddey", "entities": [{ "entityId": "josh-giddey", "entityType": "player", "nbaId": 1630581 }] }
+      ]
+    }
+  ]
+}
