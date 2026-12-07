@@ -1,0 +1,46 @@
+{
+  "slug": "records-intouchables-all-time",
+  "title": "Top 10 all-time : les records INTOUCHABLES de la NBA !",
+  "subject": "records intouchables",
+  "format": 10,
+  "temporalType": "all-time",
+  "season": null,
+  "version": 1,
+  "publishedAt": "2026-11-30",
+  "videoId": "P1TCXiaSdqU",
+  "tags": ["all-time", "moments"],
+  "rankings": [
+    {
+      "ranker": "Bastien",
+      "side": "left",
+      "entries": [
+        { "rank": 1, "name": "Wilt Wilt Wilt", "entities": [{ "entityId": "wilt-chamberlain", "entityType": "player", "nbaId": 76375 }] },
+        { "rank": 2, "name": "41 fautes", "entities": [{ "entityId": "rasheed-wallace", "entityType": "player", "nbaId": 739 }] },
+        { "rank": 3, "name": "15 806 passes", "entities": [{ "entityId": "john-stockton", "entityType": "player", "nbaId": 304 }] },
+        { "rank": 4, "name": "8 bagues de suite", "entities": [{ "entityId": "bill-russell", "entityType": "player", "nbaId": 78049 }] },
+        { "rank": 5, "name": "52 193 points", "entities": [{ "entityId": "lebron-james", "entityType": "player", "nbaId": 2544 }] },
+        { "rank": 6, "name": "6 731 rebonds off", "entities": [{ "entityId": "moses-malone", "entityType": "player", "nbaId": 77449 }] },
+        { "rank": 7, "name": "13,8 points par match", "entities": [{ "entityId": "wes-unseld", "entityType": "player", "nbaId": 78392 }] },
+        { "rank": 8, "name": "17 saisons à 50 wins", "entities": [{ "entityId": "tim-duncan", "entityType": "player", "nbaId": 1495 }, { "entityId": "san-antonio-spurs", "entityType": "team" }] },
+        { "rank": 9, "name": "3,9 secondes", "entities": [{ "entityId": "jameson-curry", "entityType": "player", "nbaId": 201191 }] },
+        { "rank": 10, "name": "26 154 points de près", "entities": [{ "entityId": "robert-parish", "entityType": "player", "nbaId": 305 }] }
+      ]
+    },
+    {
+      "ranker": "Alex",
+      "side": "right",
+      "entries": [
+        { "rank": 1, "name": "48,5 minutes /match", "entities": [{ "entityId": "wilt-chamberlain", "entityType": "player", "nbaId": 76375 }] },
+        { "rank": 2, "name": "88 matchs", "entities": [{ "entityId": "walt-bellamy", "entityType": "player", "nbaId": 76144 }] },
+        { "rank": 3, "name": "44 000 points", "entities": [{ "entityId": "lebron-james", "entityType": "player", "nbaId": 2544 }] },
+        { "rank": 4, "name": "15 806 passes déc'", "entities": [{ "entityId": "john-stockton", "entityType": "player", "nbaId": 304 }] },
+        { "rank": 5, "name": "1 522 matchs, 1 franchise", "entities": [{ "entityId": "dirk-nowitzki", "entityType": "player", "nbaId": 1717 }] },
+        { "rank": 6, "name": "55 rebonds", "entities": [{ "entityId": "wilt-chamberlain", "entityType": "player", "nbaId": 76375 }] },
+        { "rank": 7, "name": "41 techniques, 1 saison", "entities": [{ "entityId": "rasheed-wallace", "entityType": "player", "nbaId": 739 }] },
+        { "rank": 8, "name": "33 wins, série", "entities": [{ "entityId": "los-angeles-lakers", "entityType": "team" }] },
+        { "rank": 9, "name": "1 297 x10pts, série", "entities": [{ "entityId": "lebron-james", "entityType": "player", "nbaId": 2544 }] },
+        { "rank": 10, "name": "1 192 matchs, série", "entities": [{ "entityId": "a-c-green", "entityType": "player", "nbaId": 920 }] }
+      ]
+    }
+  ]
+}
