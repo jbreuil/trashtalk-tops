@@ -4,6 +4,7 @@ import { computed, ref, watch } from 'vue'
 import { useEntities } from '~/composables/useEntities'
 import { useRankingOrder } from '~/composables/useRankingOrder'
 import { useSpoiler } from '~/composables/useSpoiler'
+import { isEntityMentioned, ubiquitousEntityIds } from '~/utils/entities'
 
 const props = defineProps<{
   ranker: string
@@ -69,6 +70,31 @@ function videoLink(videoId: string | undefined, timestamp: number | undefined): 
 function entityName(ref: RankingEntityRef): string {
   return getById(ref.entityId)?.name ?? ref.entityId
 }
+
+// Subject of the TOP (linked to every entry), e.g. Kobe Bryant in his moments TOP
+const subjectIds = computed(() => ubiquitousEntityIds(props.entries))
+
+/**
+ * Entities worth displaying for an entry: the TOP subject is left out, unless
+ * it is the only entity (the label then still links to it).
+ */
+function displayEntities(entry: RankingEntry): RankingEntityRef[] {
+  const entities = entry.entities ?? []
+  const others = entities.filter(ref => !subjectIds.value.has(ref.entityId))
+  return others.length ? others : entities
+}
+
+/**
+ * Linked entities are listed under the label only when the label does not
+ * already name all of them (e.g. "41 fautes" -> Rasheed Wallace). Classic
+ * entries like "LeBron James" keep a single line, and so do entries linked
+ * only to the TOP subject ("81 Points" in Kobe Bryant's moments).
+ */
+function showsLinkedEntities(entry: RankingEntry): boolean {
+  return displayEntities(entry).some(ref =>
+    !subjectIds.value.has(ref.entityId) && !isEntityMentioned(entry.name, entityName(ref)),
+  )
+}
 </script>
 
 <template>
@@ -102,10 +128,37 @@ function entityName(ref: RankingEntityRef): string {
           </td>
           <td class="py-2.5 pr-4" @click="revealCell(entry.rank)">
             <div class="flex items-center gap-2">
+              <!-- Label not naming its entities: label + linked entities below -->
+              <div v-if="showsLinkedEntities(entry)" class="flex flex-col">
+                <span
+                  class="font-medium"
+                  :class="{
+                    'blur-md select-none': isCellBlurred(entry.rank),
+                    'cursor-pointer': isCellBlurred(entry.rank),
+                  }"
+                >
+                  {{ entry.name }}
+                </span>
+                <span
+                  class="text-xs text-[var(--color-text-soft)]"
+                  :class="{ 'blur-md select-none': isCellBlurred(entry.rank) }"
+                >
+                  <template v-for="(entityRef, i) in displayEntities(entry)" :key="entityRef.entityId">
+                    <template v-if="i > 0"> · </template>
+                    <NuxtLink
+                      :to="`/entity/${entityRef.entityId}`"
+                      class="transition-colors hover:text-primary-500"
+                      :class="{ 'pointer-events-none': isCellBlurred(entry.rank) }"
+                    >
+                      {{ entityName(entityRef) }}
+                    </NuxtLink>
+                  </template>
+                </span>
+              </div>
               <!-- Single entity: display entry.name as one link -->
               <NuxtLink
-                v-if="entry.entities?.length === 1"
-                :to="`/entity/${entry.entities[0].entityId}`"
+                v-else-if="displayEntities(entry).length === 1"
+                :to="`/entity/${displayEntities(entry)[0]!.entityId}`"
                 class="font-medium transition-colors hover:text-primary-500"
                 :class="{
                   'blur-md select-none pointer-events-none': isCellBlurred(entry.rank),
@@ -116,14 +169,14 @@ function entityName(ref: RankingEntityRef): string {
               </NuxtLink>
               <!-- Multiple entities: display each as a separate link -->
               <span
-                v-else-if="entry.entities && entry.entities.length > 1"
+                v-else-if="displayEntities(entry).length > 1"
                 class="font-medium"
                 :class="{
                   'blur-md select-none': isCellBlurred(entry.rank),
                   'cursor-pointer': isCellBlurred(entry.rank),
                 }"
               >
-                <template v-for="(entityRef, i) in entry.entities" :key="entityRef.entityId">
+                <template v-for="(entityRef, i) in displayEntities(entry)" :key="entityRef.entityId">
                   <template v-if="i > 0"> &amp; </template>
                   <NuxtLink
                     :to="`/entity/${entityRef.entityId}`"
